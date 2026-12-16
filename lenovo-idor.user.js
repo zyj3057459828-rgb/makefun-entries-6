@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Lenovo IDOR test (own A/B accounts only)
 // @namespace    muse-src-digging
-// @version      1.4
+// @version      1.5
 // @description  One-shot: swap own address ID value (any field name) in fetch/XHR/form/beacon to second own account's test address. Logs address-like requests. Disable after test.
 // @match        https://mbuy.lenovo.com.cn/*
 // @match        https://buy.lenovo.com.cn/*
@@ -12,6 +12,7 @@
 // ==/UserScript==
 (function () {
   'use strict';
+  alert('lenovo-idor start');
   var OWN_ID = '12485826';    // first own account's test address
   var TARGET_ID = '12485806'; // second own account's test address
   var swapped = false;
