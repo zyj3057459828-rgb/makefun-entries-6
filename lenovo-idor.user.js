@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Lenovo IDOR test (own A/B accounts only)
 // @namespace    muse-src-digging
-// @version      1.3
+// @version      1.4
 // @description  One-shot: swap own address ID value (any field name) in fetch/XHR/form/beacon to second own account's test address. Logs address-like requests. Disable after test.
 // @match        https://mbuy.lenovo.com.cn/*
 // @match        https://buy.lenovo.com.cn/*
@@ -189,7 +189,7 @@
     }
   } catch (e) {}
 
-  note('armed v1.3, own ' + OWN_ID + ' -> target ' + TARGET_ID + ', one-shot');
+  alert('lenovo-idor armed');/*armed-alert*/note('armed v1.3, own ' + OWN_ID + ' -> target ' + TARGET_ID + ', one-shot');
 
   // For local unit tests only; harmless in Tampermonkey.
   if (typeof module !== 'undefined' && module.exports) {
