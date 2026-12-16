@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Lenovo IDOR test (own A/B accounts only)
 // @namespace    muse-src-digging
-// @version      1.8
+// @version      1.9
 // @description  One-shot: swap own address ID value (any field name) in fetch/XHR/form/beacon to second own account's test address. Logs address-like requests. Disable after test.
 // @match        https://mbuy.lenovo.com.cn/*
 // @match        https://buy.lenovo.com.cn/*
@@ -86,6 +86,8 @@
   // can be aimed at the real field instead of guessing again.
   function inspect(kind, url, body) {
     if (swapped) return body;
+    var bodyStr0 = typeof body === 'string' ? body : '';
+    if (!/update|save|editconsignee/i.test(String(url||'')) && bodyStr0.indexOf('测试路')===-1 && !/deliverStreet|street/i.test(bodyStr0)) return body;
     var u = swapString(String(url || ''));
     var b = swapBody(body);
     if (u.changed || b.changed) {
