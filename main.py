@@ -1,0 +1,2 @@
+ENTRY = "Original inspired-by blend (public notes only, not the proprietary formula): 200g soy wax, 16g fragrance oil (8% load) = mahogany 5g, black teakwood 5g, dark oak 4g, frosted lavender 2g; CD-10 wick. Melt wax to 75C, cool to 60C, stir in fragrance 2 minutes, pour slowly into a warmed jar, center the wick. Cure 7 days before burning. Safety: never leave a burning candle unattended; trim wick to 5mm."
+print(ENTRY)
